@@ -1,20 +1,18 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090a12">
+    <meta name="description" content="Joy Adikwu is a Python Backend Developer building practical applications and software solutions.">
     <title>Joy Adikwu | Python Backend Developer</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <header>
-        <nav>
-            <h2>JOY<span>.</span></h2>
-
-            <ul>
-                <li><a href="#home">Home</a></li>
+    <header class="site-header">
+        <nav class="nav-wrap" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Joy Adikwu, home">JOY<span>.</span></a>
+            <ul class="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
@@ -24,65 +22,121 @@
     </header>
 
     <main>
-        <section id="home">
-            <p>HELLO, I'M</p>
-            <h1>Joy Adikwu</h1>
-            <h2>Python Backend Developer</h2>
-            <p>
-                I build backend applications and practical software
-                solutions using Python and modern technologies.
-            </p>
-            <a href="#projects">View My Projects</a>
-            <a href="#contact">Contact Me</a>
+        <section class="hero page-width" id="home" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-line"></span> PYTHON BACKEND DEVELOPER</p>
+                <h1 id="hero-title">Hi, I’m <span>Joy Adikwu.</span></h1>
+                <p class="hero-lede">I build useful backend applications and practical software solutions with Python, thoughtful problem solving, and a focus on how people use them.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">View Projects <span aria-hidden="true">↗</span></a>
+                    <a class="button button-secondary" href="#contact">Contact Me</a>
+                </div>
+                <a class="hero-email" href="mailto:joyadikwu2006@gmail.com">joyadikwu2006@gmail.com <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="hero-portrait-wrap" aria-label="Portrait of Joy Adikwu">
+                <div class="portrait-glow"></div>
+                <img class="profile-photo" src="images/profile.png" alt="Joy Adikwu" width="1086" height="1448" fetchpriority="high">
+                <span class="portrait-index" aria-hidden="true">01 <i></i> 06</span>
+                <span class="portrait-caption"><span></span> Building with Python</span>
+            </div>
+            <a class="scroll-cue" href="#about"><span aria-hidden="true">↓</span> Scroll to explore</a>
         </section>
 
-        <section id="about">
-            <h2>About Me</h2>
-            <p>
-                I am an aspiring Python Backend Developer passionate
-                about building useful applications, solving problems
-                and continuously improving my software development skills.
-            </p>
+        <section class="section page-width about-section" id="about" aria-labelledby="about-title">
+            <div class="section-heading">
+                <p class="eyebrow">A LITTLE ABOUT ME</p>
+                <h2 id="about-title">Curious by nature.<br><span>Builder by practice.</span></h2>
+            </div>
+            <div class="about-copy">
+                <p>I’m an aspiring Python Backend Developer who enjoys turning ideas into useful applications. I care about solving real problems, learning how systems fit together, and improving with every project I build.</p>
+                <p>My current focus is backend development with Python and the tools that help create reliable, data-driven applications.</p>
+            </div>
         </section>
 
-        <section id="skills">
-            <h2>Technical Skills</h2>
-            <p>Python</p>
-            <p>FastAPI</p>
-            <p>SQLAlchemy</p>
-            <p>PostgreSQL</p>
-            <p>HTML & CSS</p>
-            <p>Git & GitHub</p>
+        <section class="section page-width skills-section" id="skills" aria-labelledby="skills-title">
+            <div class="section-title-row">
+                <div>
+                    <p class="eyebrow">TOOLS I WORK WITH</p>
+                    <h2 id="skills-title">Technical skills</h2>
+                </div>
+                <p class="section-note">A growing toolkit for building and shipping practical software.</p>
+            </div>
+            <ul class="skills-grid" aria-label="Technical skills">
+                <li><span class="skill-index">01</span><span>Python</span><span class="skill-mark" aria-hidden="true">⌘</span></li>
+                <li><span class="skill-index">02</span><span>FastAPI</span><span class="skill-mark" aria-hidden="true">⌘</span></li>
+                <li><span class="skill-index">03</span><span>SQLAlchemy</span><span class="skill-mark" aria-hidden="true">⌘</span></li>
+                <li><span class="skill-index">04</span><span>PostgreSQL</span><span class="skill-mark" aria-hidden="true">⌘</span></li>
+                <li><span class="skill-index">05</span><span>HTML &amp; CSS</span><span class="skill-mark" aria-hidden="true">⌘</span></li>
+                <li><span class="skill-index">06</span><span>Git &amp; GitHub</span><span class="skill-mark" aria-hidden="true">⌘</span></li>
+            </ul>
         </section>
 
-        <section id="projects">
-            <h2>My Projects</h2>
-
-            <h3>OJ's Connect</h3>
-            <p>
-                A multi-vendor marketplace where businesses can
-                showcase products and customers can place orders.
-            </p>
-
-            <a href="https://github.com/joyadikwu2006/OJ-s_connect">
-                View GitHub Repository
-            </a>
-
-            <a href="https://oj-s-connect.onrender.com">
-                Visit Live Website
-            </a>
+        <section class="section page-width projects-section" id="projects" aria-labelledby="projects-title">
+            <div class="section-title-row">
+                <div>
+                    <p class="eyebrow">SELECTED WORK</p>
+                    <h2 id="projects-title">Things I’ve built</h2>
+                </div>
+                <p class="section-note">A growing collection of practical projects.</p>
+            </div>
+            <article class="project-card">
+                <div class="project-topline"><span>FEATURED PROJECT</span><span class="project-number">01 / 01</span></div>
+                <div class="project-content">
+                    <div class="project-visual" aria-hidden="true">
+                        <div class="visual-window">
+                            <div class="visual-window-bar"><span></span><span></span><span></span><b>OJ’S CONNECT</b></div>
+                            <div class="visual-storefront">
+                                <div class="visual-store-icon">O<span>J</span></div>
+                                <div><i></i><i></i></div>
+                                <div class="visual-store-lines"><i></i><i></i></div>
+                            </div>
+                            <div class="visual-flow"><span>BUSINESSES</span><b>→</b><span>PRODUCTS</span><b>→</b><span>ORDERS</span></div>
+                            <div class="visual-product-row"><i></i><i></i><i></i><i></i></div>
+                        </div>
+                        <span class="visual-orbit visual-orbit-one"></span>
+                        <span class="visual-orbit visual-orbit-two"></span>
+                    </div>
+                    <div class="project-main">
+                        <h3>OJ’s Connect<span class="project-dot">.</span></h3>
+                        <p>A multi-vendor marketplace where businesses can showcase products and customers can place orders.</p>
+                        <p class="project-label">PROJECT TYPE <span>Multi-vendor marketplace</span></p>
+                    </div>
+                </div>
+                <div class="project-bottom">
+                    <ul class="project-tags" aria-label="Project descriptors">
+                        <li>Marketplace</li>
+                        <li>Product listings</li>
+                        <li>Online ordering</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/joyadikwu2006/OJ-s_connect" target="_blank" rel="noopener noreferrer">GitHub repository <span aria-hidden="true">↗</span></a>
+                        <a href="https://oj-s-connect.onrender.com" target="_blank" rel="noopener noreferrer">Live website <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </article>
         </section>
 
-        <section id="contact">
-            <h2>Contact Me</h2>
-            <p>Email: joyadikwu2006@gmail.com</p>
-            <a href="mailto:joyadikwu2006@gmail.com">Send Me an Email</a>
+        <section class="contact-section" id="contact" aria-labelledby="contact-title">
+            <div class="contact-inner page-width">
+                <div>
+                    <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+                    <h2 id="contact-title">Let’s make something<br><span>useful together.</span></h2>
+                </div>
+                <div class="contact-action">
+                    <p>I’m open to conversations, collaborations, and opportunities to grow.</p>
+                    <a class="button button-primary" href="mailto:joyadikwu2006@gmail.com">Email Joy <span aria-hidden="true">↗</span></a>
+                    <a class="contact-address" href="mailto:joyadikwu2006@gmail.com">joyadikwu2006@gmail.com</a>
+                </div>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <p>© 2026 Joy Adikwu. All rights reserved.</p>
+    <footer class="site-footer">
+        <div class="footer-inner page-width">
+            <a class="brand" href="#home">JOY<span>.</span></a>
+            <p>Designed and built by Joy Adikwu</p>
+            <a class="back-top" href="#home">Back to top ↑</a>
+        </div>
     </footer>
-
 </body>
 </html>
