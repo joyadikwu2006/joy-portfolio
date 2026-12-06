@@ -77,16 +77,6 @@ a:focus-visible { outline: 2px solid var(--purple-bright); outline-offset: 4px; 
     position: relative;
     isolation: isolate;
 }
-.hero::after {
-    content: 'JOY ADIKWU  /  PORTFOLIO';
-    position: absolute;
-    top: 50%;
-    right: -18px;
-    color: rgba(218, 205, 239, .22);
-    font: 600 9px/1 'DM Sans', sans-serif;
-    letter-spacing: .2em;
-    writing-mode: vertical-rl;
-}
 .hero::before {
     content: '';
     width: 540px;
